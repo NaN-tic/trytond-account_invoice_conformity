@@ -184,6 +184,12 @@ class Conformity(ModelSQL, ModelView):
         activity.employee = employee
         return [activity]
 
+    def get_rec_name(self, name):
+        if self.state:
+            field = type(self).state
+            return field.translated().__get__(self, type(self))
+        return super().get_rec_name(name)
+
 
 class Invoice(metaclass=PoolMeta):
     __name__ = 'account.invoice'
