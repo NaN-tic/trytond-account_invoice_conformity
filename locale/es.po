@@ -111,11 +111,6 @@ msgctxt "field:account.invoice.conformity.wizard.start,user:"
 msgid "Active User"
 msgstr "Usuario Activo"
 
-msgctxt ""
-"field:account.invoice.nonconformity.wizard.start,conforming_description:"
-msgid "Conforming Description"
-msgstr "Descripción"
-
 msgctxt "field:account.invoice.nonconformity.wizard.start,conformity:"
 msgid "Conformity"
 msgstr "Conformidad"
@@ -298,11 +293,6 @@ msgstr "Pendiente"
 
 msgctxt ""
 "selection:account.invoice.nonconformity.wizard.start,conformity_state:"
-msgid "Nonconforming"
-msgstr "No Conforme"
-
-msgctxt ""
-"selection:account.invoice.nonconformity.wizard.start,conformity_state:"
 msgid "Nonconforming Pending"
 msgstr "No conforme pendiente"
 
@@ -359,6 +349,20 @@ msgstr "Cancelar"
 msgctxt "wizard_button:account.invoice.nonconformity.wizard,start,end:"
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgctxt ""
+"field:account.invoice.nonconformity.wizard.start,conforming_description:"
+msgid "Conforming Description"
+msgstr "Descripción"
+
+msgctxt "model:account.configuration.default_account,string:"
+msgid "Account Configuration Default Account"
+msgstr "Configuración de cuentas por defecto"
+
+msgctxt ""
+"selection:account.invoice.nonconformity.wizard.start,conformity_state:"
+msgid "Nonconforming"
+msgstr "No Conforme"
 
 msgctxt ""
 "wizard_button:account.invoice.nonconformity.wizard,start,nonconforming:"
